@@ -101,6 +101,5 @@ and `OK` each time. Run it several times: one lucky list proves nothing. `sort -
 
 - The push_swap subject, version 10.1, chapter *Bonus part*: where the checker and its
   expected behaviour are described.
-- `man uname`, `man xattr` (macOS), `man 3 exec`
-- Gatekeeper and the quarantine attribute -
-  https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web
+- [`man uname`](https://man.archlinux.org/man/uname), [`man xattr`](https://man.archlinux.org/man/xattr) (macOS), [`man 3 exec`](https://man7.org/linux/man-pages/man3/exec.3.html)
+- [Gatekeeper and the quarantine attribute](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
