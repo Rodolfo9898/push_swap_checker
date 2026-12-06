@@ -15,12 +15,12 @@ dir=$(cd "$(dirname "$src")" && pwd)
 
 case $(uname -s) in
 	Darwin)
-		bin=$dir/src/checker_Mac
+		bin=$dir/sources/checker_Mac
 		# A file downloaded from the intranet is quarantined, and macOS kills it.
 		xattr -d com.apple.quarantine "$bin" 2>/dev/null
 		;;
 	Linux)
-		bin=$dir/src/checker_linux
+		bin=$dir/sources/checker_linux
 		;;
 	*)
 		echo "checker_OS: unsupported OS: $(uname -s)" >&2
